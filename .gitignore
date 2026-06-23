@@ -1,0 +1,8 @@
+# MPLAB X build artifacts
+build/
+dist/
+.generated_files/
+nbproject/Makefile-*
+nbproject/Package-*
+*.mc3
+mcc-manifest-autosave.yml
